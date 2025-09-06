@@ -1,0 +1,116 @@
+.body{
+    background-color: rgb(125, 203, 203);
+    min-height: 100%;
+    height: auto;
+}
+
+html{
+  min-height: 100%;
+  height: auto; 
+}
+
+header {
+    background-color: black;
+    font-size:max(3vw, 2vw); 
+}
+
+nav {
+    text-align: center;
+    justify-content: space-evenly;
+    background-color: beige;
+    font-size:max(1vw, 1vw); 
+}
+
+.navBar{
+    color: black;
+}
+
+h1 {
+    color: white;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.imgContainer {
+    display: flex;
+    justify-content:center;
+}
+
+.teamImags{
+    flex-wrap: wrap;
+    /*display: flex;*/
+    align-items: center;
+    justify-content: space-evenly;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.figcap{
+    text-align:center;
+    font-size:max(1vw, 1vw)
+}
+
+/* footer {
+    text-align: center;
+    font-size:max(1vw, 1vw);
+}  */
+
+.imgbox{
+    text-align: center;
+    width:40%;
+}
+
+.phra{
+    font-size:max(1vw, 1vw);
+    text-align: center;
+}
+
+.footer{
+    text-align: center;
+    /* font-size:max(1vw, 1vw); */
+    background-color: antiquewhite;
+    font-size: smaller;
+    color: gray;
+    position: static;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+#table{
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+#abouth2{
+    text-align: left;
+    margin-left: 25%;
+}
+
+.li{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.navBar:hover{
+    color:red;
+}
+
+.navBar:active{
+    color:blue;
+}
+
+th{
+    background-color: lightgray;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
